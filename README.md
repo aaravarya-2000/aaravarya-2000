@@ -1,13 +1,21 @@
-# 👋 Hi, I’m Anuroop 
+# Aarav Arya (Anuroop Arya)
 
-- 👀 I’m interested in Data Science, Machine Learning and Artificial Intelligence.
-- 🌱 I’m currently learning advanced Machine Learning techniques, AI model optimization.
-- 💞️ I’m looking to collaborate on innovative AI projects, open-source contributions, and impactful data science initiatives.
-- 📫 How to reach me: You can connect with me on [LinkedIn]([https://www.linkedin.com/in/anuroop-arya](https://www.linkedin.com/in/anuroop-arya-803b2625b/)) or email me at [your email address].
-- 😄 Pronouns: He/Him
-- ⚡ Fun fact: I started my journey in architecture and transitioned into the tech world, combining creativity with technology to solve real-world problems.
+I’m the **co-founder and CEO of [Superbuilt AI](https://www.superbuilt.ai/)**. [Gourika Manro](https://www.superbuilt.ai/founders) and I build autonomous AI coworkers for architecture, engineering and construction (AEC) firms and engineering, procurement and construction (EPC) contractors.
 
-<!---
-mylifeasAnuroop/mylifeasAnuroop is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Each AI coworker runs on its own computer, learns the firm’s standards and uses the team’s software to review drawings, check specifications and prepare bills of quantities.
+
+## What happens when a wall moves 300 mm?
+
+A designer moves a five-metre partition to give a meeting room a little more space. The meeting room has a timber floor. The lobby next door has stone.
+
+**Yesterday’s estimate still gets the total floor area exactly right.** But it’s now short 1.5 m² of timber and over by 1.5 m² of stone.
+
+That’s a test I’d give an AI agent. Can it spot the revision, find the two affected rows in the estimate and show the reviewer which drawing and finish schedule justify the change?
+
+## How I got here
+
+I started teaching myself AI on YouTube after work at a design studio in Bhopal. I was trying to get out of architecture. I ended up building a company around the work I knew best.
+
+At **HeadOn**, I studied generative AI and autonomous agents as an AI research scientist. I later joined **Wasserstoff** as an applied AI engineer. At Superbuilt, I served as Chief AI Scientist before becoming CEO in April 2026.
+
+[Explore Superbuilt’s capabilities](https://www.superbuilt.ai/agent-directory) · [Find me on LinkedIn](https://www.linkedin.com/in/aaravarya/)
